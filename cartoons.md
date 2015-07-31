@@ -3,9 +3,7 @@
 
 ![powerpuff](http://wac.450f.edgecastcdn.net/80450F/hot1047.com/files/2013/12/powerpuff.gif)
 
-* 
-***
-bublles
+* bublles
 
 ![bublles](https://s-media-cache-ak0.pinimg.com/236x/39/13/5e/39135e08a8172b8834a08f9f083090bc.jpg)
 
