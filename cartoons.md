@@ -17,5 +17,5 @@
 
 
 
-p.s. interesstin pages
-* [zodiac](https://github.com/sal0/test/wiki)
+p.s. interesstin page
+* [zodiac](https://github.com/sal0/test/wiki/zodiac)
